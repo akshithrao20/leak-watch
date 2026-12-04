@@ -1,0 +1,16 @@
+{
+ "groups": [{"name": "fakegroup", "meta": "Made-up group used only in tests."}],
+ "markets": [],
+ "posts": [
+  {"post_title": "examplewidgets.test", "discovered": "2026-11-28 10:00:00.000000",
+   "description": "Example Widgets makes demo widgets. Stolen: 10GB", "group_name": "fakegroup"},
+  {"post_title": "Example Widgets Inc.", "discovered": "2026-11-29 09:00:00.000000",
+   "description": "Same victim posted again by a second made-up group.", "group_name": "othergroup"},
+  {"post_title": "Sample Logistics LLC", "discovered": "2026-11-30 08:00:00.000000",
+   "description": "Logistics firm whose customers include Example Widgets.", "group_name": "fakegroup"},
+  {"post_title": "Unrelated Bakery", "discovered": "2026-11-30 07:00:00.000000",
+   "description": "A bakery with no link to the company.", "group_name": "fakegroup"}
+ ],
+ "leaks": [],
+ "notes": []
+}

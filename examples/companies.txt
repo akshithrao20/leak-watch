@@ -1,0 +1,6 @@
+# One company per line: Company Name, domain (domain is optional)
+# Use public example names here. Keep real vendor lists in a *.local.txt file (git-ignored).
+Example Corp, example.com
+Example Widgets Inc, example.org
+Contoso Ltd, contoso.com
+Fabrikam Inc, fabrikam.com
